@@ -12,7 +12,7 @@ The system will continuously transmit sensor values to a host machine (Client) v
 
 This system has the potential to make a significant impact on the environment by helping to reduce the amount of pollution emitted by vehicles. By monitoring the pollutants emitted by the engine and optimizing the engine's combustion process, the system can help reduce the overall carbon footprint of a vehicle.
 
-Extended Goal - Adding the MQ7 sensor to Raspberry Pi would be an extended goal.
+Extended Goal - Adding the BME280 sensor to Raspberry Pi would be an extended goal.
 
 # Block Diagram
 ![image](https://user-images.githubusercontent.com/112426457/230775420-9cebba69-e51e-4392-bdba-e832aa998988.png)
