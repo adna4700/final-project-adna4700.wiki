@@ -23,12 +23,12 @@ Buildroot will be used as a target build system, for Raspberry PI Board.
 Supporting Links:
 1. [I2C Hardware Support Link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
 2. [Docker on Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot)
-3. [MQ7 Driver](https://github.com/fjebaker/MQ7)
-4. [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
-5. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
+
 
 # Open Source Projects Used
-N/A 
+1. [MQ7 Driver](https://github.com/fjebaker/MQ7)
+2. [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
+3. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
 
 # Previously Discussed Content
 1. Socket Communication from Assignments (For Socket Communication Implementation)
