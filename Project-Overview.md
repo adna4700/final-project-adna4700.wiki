@@ -26,12 +26,12 @@ Buildroot will be used as a target build system, for Raspberry PI Board.
 TBD: Mention the hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
 1. Rasberry PI 3 (Count 1 - Borrowed from the department)
-2. BME280 Sensor (count 1 - will source myself)
-3. MQ7 Sensor (Count 1 - will source myself)
+2. BME280 Sensor (count 1 - will source by myself)
+3. MQ7 Sensor (Count 1 - will source by myself)
 
 Supporting Links:
-1. [I2C Hardware Support Link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c
-2. [Docker on Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot)https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot
+1. [I2C Hardware Support Link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+2. [Docker on Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot)
 3. [MQ7 Driver](https://github.com/fjebaker/MQ7)
 4. [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
 5. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
@@ -45,8 +45,8 @@ N/A
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the as socket or eschar components either partially or completely.
 
-1. Socket Communication from Assignments
-2. Buildroot Setup from Assignments
+1. Socket Communication from Assignments (For Socket Communication Implementation)
+2. Buildroot Setup from Assignments (For Buildrrot Setup for Rasberry PI)
 
 
 # New Content
