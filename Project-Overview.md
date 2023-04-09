@@ -4,13 +4,15 @@
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
-The goal of this project is to create a system that can effectively monitor and measure the pollutants emitted by a vehicle's engine. This system is composed of two primary sensors: the BME280 sensor and the MQ7 sensor, both of which are connected to a Raspberry Pi.
+The goal of this project is to create a system that can effectively monitor and measure the pollutants emitted by a vehicle's engine. This system is composed of two primary sensors: the BME280 sensor and the MQ7 sensor (I2C), both of which are connected to a Raspberry Pi.
 
 The MQ7 sensor (I2C) will be used to measure the concentrations of different gases in the exhaust system, such as oxygen, carbon monoxide, and nitrogen oxides. This information can be used to optimize the engine's combustion process and reduce emissions. The BME280 sensor (I2C) is used to monitor the ambient air quality around the car. This information can be utilized to optimize the engine's emissions control system and reduce pollution.
 
 The system will continuously transmit sensor values to a host machine (Client) via a Socket communication. This data can then be analyzed and processed in order to make informed decisions about how to improve the engine's efficiency and reduce emissions.
 
 This system has the potential to make a significant impact on the environment by helping to reduce the amount of pollution emitted by vehicles. By monitoring the pollutants emitted by the engine and optimizing the engine's combustion process, the system can help reduce the overall carbon footprint of a vehicle.
+
+Extended Goal - Adding the MQ7 sensor to Raspberry Pi would be an extended goal.
 
 # Block Diagram
 ![image](https://user-images.githubusercontent.com/112426457/230775420-9cebba69-e51e-4392-bdba-e832aa998988.png)
