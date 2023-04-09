@@ -14,4 +14,4 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Aditi              | [Buildroot Environment Setup](https://github.com/adna4700/final-project-adna4700/issues/1) |
-| Sprint 1     | :x:                | Aditi              | [I2C Communication Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+
