@@ -1,4 +1,4 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+# Automotive Emissions Monitoring System
 
 # Overview
 TBD: Add your project overview, including goals and motivation.
@@ -13,24 +13,26 @@ The system will continuously transmit sensor values to a host machine (Client) v
 This system has the potential to make a significant impact on the environment by helping to reduce the amount of pollution emitted by vehicles. By monitoring the pollutants emitted by the engine and optimizing the engine's combustion process, the system can help reduce the overall carbon footprint of a vehicle.
 
 # Block Diagram
+![image](https://user-images.githubusercontent.com/112426457/230775420-9cebba69-e51e-4392-bdba-e832aa998988.png)
 
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
-Buildroot will be used as a target build system.
+Buildroot will be used as a target build system, for Raspberry PI Board.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+TBD: Mention the hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-1. Rasberry PI 3 (1 - Brrowed from the department)
-2. BME280 Sensor
-3. MQ7 Sensor
+1. Rasberry PI 3 (Count 1 - Borrowed from the department)
+2. BME280 Sensor (count 1 - will source myself)
+3. MQ7 Sensor (Count 1 - will source myself)
 
 Supporting Links:
-1. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c
-2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot
-3. https://github.com/fjebaker/MQ7
-4. https://github.com/boschsensortec/BME280_driver
+1. [I2C Hardware Support Link](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c
+2. [Docker on Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot)https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Docker-on-Buildroot
+3. [MQ7 Driver](https://github.com/fjebaker/MQ7)
+4. [BME280 Driver](https://github.com/boschsensortec/BME280_driver)
+5. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
@@ -41,11 +43,15 @@ N/A
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the as socket or eschar components either partially or completely.
 
+1. Socket Communication from Assignments
+2. Buildroot Setup from Assignments
+
+
 # New Content
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 1. Buildroot on Rasberry Pi
-2. I2C communication protocol on build root
+2. I2C communication protocol on buildroot
 
 
 # Shared Material
@@ -67,7 +73,7 @@ TBD: list members.  List high-level roles in the project for each member
 
 Aditi Nanaware
 - Interfacing Sensors with the Raspberry PI (Server)
-- Setting up Buildroot for Server
+- Setting up Buildroot for the system
 - Implementing Socket Programming
 
 # Schedule Page
