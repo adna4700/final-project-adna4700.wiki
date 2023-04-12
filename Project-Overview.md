@@ -13,7 +13,7 @@ Extended Goal - Adding the BME280 sensor to Raspberry Pi would be an extended go
 The main motivation for this project is to learn to implement the Buildroot build environment for the hardware platform i.e on Raspberry Pi. Further, learn about interfacing the sensors and establish socket communication in the respective build environment
 
 # Block Diagram
-![image](https://user-images.githubusercontent.com/112426457/230775420-9cebba69-e51e-4392-bdba-e832aa998988.png)
+![image](https://user-images.githubusercontent.com/112426457/231609664-8fcaabda-8231-46b8-acdf-8d6a26a602e3.png)
 
 # Target Build System
 Buildroot will be used as a target build system, for Raspberry PI Board.
