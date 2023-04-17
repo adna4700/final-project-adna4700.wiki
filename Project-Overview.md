@@ -45,7 +45,7 @@ Supporting Links:
 N/A
 
 # Source Code Organization
-Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/adna4700/final-project-adna4700-buildroot)
+Buildroot Repository will be hosted at [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-adna4700)
 
 Application code will be hosted in a repository at [Application Code](https://github.com/adna4700/final-project-adna4700)
 
